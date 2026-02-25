@@ -8,15 +8,15 @@ def main():
 
     while True:
         print("\n" + "="*50)
-        print("        MENÚ DE OPCIONES")
+        print("       Options")
         print("="*50)
-        print("1. Opción 1: Insert head")
-        print("2. Opción 2: Insert tail")
-        print("3. Opción 3: Remove an element")
-        print("4. Opción 4: Remove all duplicate nodes")
-        print("5. Opción 5: Search for an element")
-        print("6. Opción 6: Size of the list")
-        print("7. Opción 7: Salir del programa")
+        print("1. Option 1: Insert head")
+        print("2. Option 2: Insert tail")
+        print("3. Option 3: Remove an element")
+        print("4. Option 4: Remove all duplicate nodes")
+        print("5. Option 5: Search for an element")
+        print("6. Option 6: Size of the list")
+        print("7. Option 7: Exit program")
         print("="*50)
         
         try:
